@@ -15,22 +15,22 @@
     },
     {
         "device_id": "f9c0194f24024629",
-        "username": "admin",
-        "password": "admin1",
+        "username": "arafat",
+        "password": "admin",
         "expirydate": "15-12-2026",
         "Allowoffline": false
     },
     {
         "device_id": "812b61248418ad36",
-        "username": "admin123",
-        "password": "admin123",
+        "username": "arafat",
+        "password": "admin",
         "expirydate": "15-12-2026",
         "Allowoffline": false
     },
         {
         "device_id": "bedac7316708a8c7",
         "username": "arafat",
-        "password": "arafat123",
+        "password": "admin",
         "expirydate": "15-12-2026",
         "Allowoffline": false
     }
